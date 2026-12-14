@@ -1,0 +1,8 @@
+// Déclaration des zones
+// - stage.local
+// - 56.168.192.in-addr.arpa
+
+zone stage.local. {
+  type master;
+  file "stage.local";
+};
