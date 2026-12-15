@@ -1,0 +1,14 @@
+$TTL 86400
+@             IN  SOA  localhost  root.stage.local (
+                       2026121401 ; Numéro de série
+                               1d ; Fréquence de rafraîchissement
+                               1h ; Délai avant nouvelle tentative
+                               1w ; Durée de validité des infos en l'absence du primaire
+                               6h ; Durée de mise en cache des réponses négatives
+                       )
+              IN  NS  dns1.stage.local.
+
+200           IN  PTR dns1.stage.local.
+200           IN  PTR mail1.stage.local.
+210           IN  PTR mail2.stage.local.
+220           IN  PTR mail3.stage.local.
