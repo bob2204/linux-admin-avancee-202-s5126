@@ -2,7 +2,16 @@
 // - stage.local
 // - 56.168.192.in-addr.arpa
 
-zone stage.local. {
+// Zone forward
+zone stage.local {
   type master;
   file "stage.local";
+  allow-transfer { 192.168.56.200; };
+};
+
+// Zone reverse
+zone 56.168.192.in-addr.arpa {
+  type master;
+  file "192.168.56.rev";
+  allow-transfer { 192.168.56.200; };
 };
